@@ -107,7 +107,7 @@ progress { width:100%; height:.48rem; accent-color:var(--gold); }
 .opening h2 { max-width:8em; color:#ffe3a5; font-size:clamp(2rem,5vw,5rem); line-height:1.08; }
 .opening-copy p { max-width:21em; color:var(--muted); font-size:1.1rem; }
 .opening-copy .tools { flex-wrap:wrap; justify-content:flex-start; }
-.opening-art { position:relative; height:100%; min-height:0; background:radial-gradient(ellipse at 60% 75%,#4e7858,transparent 63%); }
+.opening-art { position:relative; height:100%; min-height:0; }
 .opening-art img { position:absolute; width:50%; filter:drop-shadow(0 7px 9px #102c3090); }
 .moon { position:absolute; inset:10% 11% auto auto; width:63%; max-height:75%; aspect-ratio:1; border-radius:50%; background:radial-gradient(circle at 40% 30%,#ffebae,#adcc98 67%,#719b78); opacity:.9; }
 .hero-bird { top:4%; left:0; transform:rotate(-9deg); }
@@ -181,7 +181,7 @@ progress { width:100%; height:.48rem; accent-color:var(--gold); }
 .start-tree { outline:2px solid var(--gold); outline-offset:3px; animation:start-tree-pulse 1.2s ease-in-out 4; }
 .start-tree:focus-visible { outline-color:white; }
 @keyframes start-tree-pulse {
-  50% { outline-offset:6px; box-shadow:0 0 12px #ffda91a0; }
+  50% { outline-offset:6px; outline-color:#ffffff; }
 }
 @media (prefers-reduced-motion:reduce) {
   .start-tree { animation:none; }
@@ -227,7 +227,7 @@ progress { width:100%; height:.48rem; accent-color:var(--gold); }
 
 .tree-diagram { display:flex; align-items:flex-start; padding:6px; overflow:hidden; }
 .tree-diagram > .diagram-branch { margin-inline:auto; }
-.diagram-branch { display:flex; flex-direction:column; align-items:center; width:max-content; }
+.diagram-branch { display:flex; flex-direction:column; align-items:center; width:max-content; flex-shrink:0; }
 .diagram-node { width:7.4rem; text-align:center; background:#193e41; border:1px solid var(--line); border-radius:.55rem; overflow:hidden; }
 .diagram-animals { display:flex; justify-content:center; flex-wrap:wrap; gap:2px; padding:.2rem; }
 .diagram-animals img { display:block; object-fit:contain; background:#f3e6bd; border-radius:.2rem; }
@@ -254,3 +254,50 @@ progress { width:100%; height:.48rem; accent-color:var(--gold); }
 .diagram-animals .correction-card { min-height:0; padding:2px; border:2px solid var(--gold); border-radius:.3rem; cursor:grab; }
 .diagram-node[data-correction-side] { border:2px dashed var(--green); }
 .diagram-node [data-action=move-correction] { min-height:28px; margin:.2rem; font-size:.8rem; padding:.15rem .35rem; }
+
+/* A persistent library selector keeps both learning activities in the same collection. */
+.lesson-nav { display:grid; grid-template-columns:minmax(16rem,.8fr) minmax(0,1.5fr); align-items:center; gap:.75rem; }
+.bank-picker { gap:.5rem; color:var(--green); white-space:nowrap; }
+.bank-picker select { min-width:0; width:100%; color:var(--ink); }
+.lesson-nav .tabs { padding:0; }
+.pair-select { grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto; }
+.animal-reference { min-height:0; display:grid; grid-template-rows:minmax(0,1fr) auto auto; text-align:center; }
+.animal-reference .picture { min-height:0; }
+.species-origin,.animal-reference a { font-size:.76rem; line-height:1.25; color:var(--muted); }
+.animal-reference a { text-underline-offset:3px; }
+.observation-hint { display:block; margin-top:.25rem; font-size:.78rem; font-weight:500; line-height:1.35; }
+.source-links { font-size:.76rem; color:var(--muted); }
+.comparison-note { display:block; color:var(--muted); font-size:.82rem; font-weight:500; }
+.venn { align-items:center; }
+.venn li { font-size:clamp(.8rem,1.3vw,1rem); line-height:1.4; }
+::selection { background:var(--gold); color:#102c30; }
+* { scrollbar-color:var(--line) var(--paper); scrollbar-width:thin; }
+@media (max-width:1000px) {
+  .lesson-nav { grid-template-columns:1fr; gap:.35rem; }
+  .bank-picker { justify-content:space-between; }
+  .bank-picker select { width:auto; }
+}
+@media (max-width:660px) {
+  h1 { font-size:1.35rem; }
+  .masthead { gap:.2rem; }
+  .quiet { padding:.3rem .4rem; font-size:.85rem; }
+  .bank-picker { font-size:.88rem; }
+  .bank-picker select { max-width:75%; }
+  .compare { grid-template-rows:auto minmax(4rem,.5fr) minmax(0,2fr) auto; gap:.3rem; }
+  .pair-select { gap:.3rem; }
+  .pair-select { grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+  .pair-select > button { grid-column:1/-1; }
+  .pair-select label { min-width:0; font-size:.8rem; }
+  .pair-select select { min-width:0; width:100%; font-size:.85rem; padding-inline:.3rem; }
+  .venn { padding:.4rem .2rem; gap:.15rem; }
+  .venn section button { font-size:.8rem; min-height:40px; }
+  .venn li { font-size:.88rem; line-height:1.4; }
+  .venn-footer { font-size:.88rem; }
+  .species-origin,.animal-reference a { font-size:.68rem; }
+}
+@media (max-height:500px) and (orientation:landscape) {
+  .lesson-nav { grid-template-columns:minmax(14rem,1fr) 1.5fr; gap:.5rem; }
+  .bank-picker { font-size:.8rem; }
+  .compare { grid-template:auto minmax(0,1fr) auto / minmax(0,.5fr) minmax(0,1.5fr); }
+  .venn li { font-size:.78rem; line-height:1.25; }
+}

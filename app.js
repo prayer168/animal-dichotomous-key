@@ -2,14 +2,15 @@ const activity = document.querySelector("#activity");
 const status = document.querySelector("#status");
 const tabs = [...document.querySelectorAll("[data-tab]")];
 const compact = matchMedia("(max-width: 660px), (max-height: 500px)");
-const pools = [animals.filter(a => a.group === 0), animals.filter(a => a.group === 1 || a.group === 2), animals.filter(a => a.group === 3)];
-const landMovements = [
-  pools[1].filter(a => a.group === 1),
-  pools[1].filter(a => ["elephant", "giraffe", "panda", "camel", "rhino", "hippo"].includes(a.id)),
-  pools[1].filter(a => ["zebra", "tiger", "goat", "ostrich"].includes(a.id))
-];
-const featureList = Object.entries(traits).map(([id, label]) => ({
-  id, label, test: animal => id === "legs" ? !animal.flags.includes("zero") : animal.flags.includes(id)
+let bank = "common";
+const bankNames = {common:"常見動物篇",taiwan:"臺灣本土動物篇",world:"世界動物進階篇"};
+function bankAnimals() { return animals.filter(animal=>animal.banks.includes(bank)); }
+function samplingPools() {
+  const available = bankAnimals();
+  return ["air","land","water"].map(environment=>available.filter(a=>a.environment===environment));
+}
+const featureList = Object.entries({...traits,four:"有四肢（不含翅膀或鰭肢）",...questionTraits}).map(([id, label]) => ({
+  id, label, test: animal => animal.observations?.[id] ?? null
 }));
 const features = Object.fromEntries(featureList.map(feature => [feature.id, feature]));
 
@@ -37,11 +38,13 @@ function shuffle(items) {
 }
 
 function sample(count) {
+  const pools = samplingPools();
   const extra = shuffle([0, 1, 2]).slice(0, count % 3);
   return shuffle(pools.flatMap((pool, index) => {
     const quantity = Math.floor(count / 3) + Number(extra.includes(index));
     if (index !== 1) return shuffle(pool).slice(0, quantity);
-    const required = shuffle(landMovements).map(group => shuffle(group)[0]).slice(0, quantity);
+    const byClass = [...new Set(pool.map(a=>a.profile.lineage))].map(lineage=>pool.filter(a=>a.profile.lineage===lineage));
+    const required = shuffle(byClass).map(group => shuffle(group)[0]).slice(0, quantity);
     return [...required, ...shuffle(pool.filter(animal => !required.includes(animal))).slice(0, quantity - required.length)];
   }));
 }
@@ -69,10 +72,10 @@ function select(id, label, choices, selected) {
     `<option value="${value}" ${String(value) === String(selected) ? "selected" : ""}>${text}</option>`).join("")}</select></label>`;
 }
 
-function picture(animal, draggable = false) {
+function picture(animal, draggable = false, hint = false) {
   return `<figure class="picture" ${draggable ? 'draggable="true"' : ""}>
     <img src="assets/${animal.id}.svg" width="240" height="160" alt="" draggable="false">
-    <figcaption>${animal.name}</figcaption>
+    <figcaption>${animal.name}${hint ? `<small class="observation-hint">${animal.clue}</small>` : ""}</figcaption>
   </figure>`;
 }
 
@@ -93,10 +96,10 @@ function deck() {
   const pageSize = compact.matches ? 4 : 12;
   const pages = Math.ceil(batch.length / pageSize);
   deckPage = Math.min(deckPage, pages - 1);
-  const groupCounts = pools.map(pool => batch.filter(animal => pool.includes(animal)).length);
+  const groupCounts = samplingPools().map(pool => batch.filter(animal => pool.includes(animal)).length);
   return `<section class="screen">${controls}
-    <div class="gallery">${batch.slice(deckPage * pageSize, (deckPage + 1) * pageSize).map(a=>picture(a)).join("")}</div>
-    <div class="bar deck-footer"><p>空中 ${groupCounts[0]} ・陸地 ${groupCounts[1]} ・水中 ${groupCounts[2]}</p>
+    <div class="gallery">${batch.slice(deckPage * pageSize, (deckPage + 1) * pageSize).map(a=>picture(a,false,bank==="world")).join("")}</div>
+    <div class="bar deck-footer"><p>鳥蟲／空中 ${groupCounts[0]} ・陸地 ${groupCounts[1]} ・水域 ${groupCounts[2]}</p>
       ${pages > 1 ? `<div class="tools">${button("deck-page","上一頁",{value:-1,disabled:deckPage===0})}
       <span>${deckPage+1} / ${pages}</span>${button("deck-page","下一頁",{value:1,disabled:deckPage===pages-1})}</div>` : ""}
       ${button("go","按我進行二分法",{value:"tree",style:"primary start-tree"})}</div></section>`;
@@ -143,7 +146,7 @@ function diagramBranch(node, incoming = "", correctionSide = "") {
     const side = index === 0 ? "yes" : "no";
     const label = questionLabel(node.question).slice(0,-2);
     const outcome = label.startsWith("有") ? (side === "yes" ? label : "沒" + label)
-      : questionLabel(node.question) + " " + branchLabel(side,node.question);
+      : branchLabel(side,node.question);
     return `<li>${diagramBranch(child,outcome,node === reviewBranch ? side : "")}</li>`;
   }).join("")}</ul>` : "";
   return `<div class="diagram-branch"><div class="diagram-node${node === activeBranch ? " diagram-active" : ""}" ${correctionSide ? `data-correction-side="${correctionSide}"` : ""}>
@@ -160,7 +163,7 @@ function tree() {
     : "所有動物都已分到各自的末端。現在可以核對整棵樹。";
     return '<section class="screen"><h2>分類樹總覽</h2><div class="tree-review tree-diagram" role="region" aria-label="由上往下的分類樹" tabindex="0">' + diagramBranch(rootBranch) +
       '</div><div class="bar tree-footer"><p>' + message + '</p>' +
-      (sorted ? button("go","前往維恩圖",{value:"venn",style:"primary"}) :
+      (sorted ? button("go","前往文氏圖",{value:"venn",style:"primary"}) :
         reviewBranch ? button("retry","修正分支",{style:"primary"}) :
         button("check","檢查整棵樹",{style:"primary"})) + '</div></section>';
   }
@@ -219,7 +222,10 @@ function answer(animal,id) {
 
 function availableQuestions({cards,path}) {
   const shared = featureList.map(feature=>feature.id).filter(id=>
-    cards.some(animal=>answer(animal,id)==="yes") && cards.some(animal=>answer(animal,id)==="no"));
+    cards.every(animal=>features[id].test(animal)!==null) &&
+    cards.some(animal=>answer(animal,id)==="yes") && cards.some(animal=>answer(animal,id)==="no"))
+    .sort((a,b)=>Math.abs(cards.filter(animal=>answer(animal,a)==="yes").length-cards.length/2)-
+      Math.abs(cards.filter(animal=>answer(animal,b)==="yes").length-cards.length/2));
   // A card-specific observation can separate animals with identical shared flags.
   const candidates = [...shared, ...cards.map(animal=>animal.id)];
   const unused = candidates.filter(id => !path.some(step => step.startsWith(questionLabel(id) + " ")));
@@ -236,12 +242,37 @@ function activateBranch(node) {
 function comparison() {
   const [left, right] = pair.map(id=>animals.find(a=>a.id===id));
   const labels = [[],[],[]];
-  for (const feature of featureList) {
-    const inLeft = feature.test(left);
-    const inRight = feature.test(right);
-    if (inLeft || inRight) labels[inLeft ? Number(inRight) : 2].push(feature.label);
+  // Compare only known values in the same observation dimension.
+  // A missing value never supplies a negative statement about an animal.
+  const fields = ["lineage","cover","limbs","shape"];
+  for (const field of fields) {
+    const a = left.profile?.[field];
+    const b = right.profile?.[field];
+    if (!a || !b) continue;
+    const format = value => field === "lineage" ? "屬於" + value : value;
+    if (a === b) labels[1].push(format(a));
+    else { labels[0].push(format(a)); labels[2].push(format(b)); }
   }
-  if (!features.legs.test(left) && !features.legs.test(right)) labels[1].push("沒有步行用的腳");
+  const leftClues = left.profile?.diagnostic?.split(/，|、/).filter(Boolean) || [];
+  const rightClues = right.profile?.diagnostic?.split(/，|、/).filter(Boolean) || [];
+  if (leftClues.length && rightClues.length) {
+    labels[1].push(...leftClues.filter(clue=>rightClues.includes(clue)));
+    labels[0].push(...leftClues.filter(clue=>!rightClues.includes(clue)));
+    labels[2].push(...rightClues.filter(clue=>!leftClues.includes(clue)));
+  }
+  for (const feature of featureList) {
+    const label = feature.label.replace("（需參考動物類群）", "");
+    if (feature.test(left)===true && feature.test(right)===true && !labels[1].includes(label)) labels[1].push(label);
+  }
+  if(left.flags?.includes("exoskeleton") && right.flags?.includes("exoskeleton") && !labels[1].includes("體表有外骨骼")) labels[1].push("體表有外骨骼");
+  for (const side of [0,2]) labels[side]=labels[side].filter(label=>!labels[1].includes(label));
+  if (!labels[1].length) labels[1].push("都屬於動物");
+  // Specific observations lead; retain up to four facts per region for projection.
+  for (const side of [0,2]) {
+    const unique = [...new Set(labels[side])];
+    labels[side] = unique.length>4 ? [unique.at(-1),...unique.slice(0,3)] : unique;
+  }
+  labels[1] = [...new Set(labels[1])].slice(0,4);
   const correctZone = labels[1].length ? 1 : labels[0].length ? 0 : 2;
   return {left,right,labels,correctZone,challenge:labels[correctZone][0]};
 }
@@ -253,18 +284,18 @@ function vennSolved() {
 
 function venn() {
   const {left,right,labels,challenge} = comparison();
-  const choices = animal => animals.filter(a=>a!==animal).map(a=>[a.id,a.name]);
+  const choices = animal => bankAnimals().filter(a=>a!==animal).map(a=>[a.id,a.name]);
   const solved = vennSolved();
   const showFeatures = !vennChallenge || solved;
   const question = showFeatures && solved
     ? vennChallenge ? "任務完成！你找對了特徵所在的區域。" : "答對了！試著換一種動物比較。"
     : `「${challenge}」應放在哪一區？${vennGuess===null ? "" : " 先判斷左邊有沒有這項特徵，再判斷右邊。"}`;
   return `<section class="screen compare">
-    <div><h2>比較兩種動物</h2>
-      <div class="pair-select">${select("left","左圈",choices(right),left.id)}${select("right","右圈",choices(left),right.id)}</div>
+    <div><h2>文氏圖：比較兩種動物</h2>
+      <div class="pair-select">${select("left","左圈",choices(right),left.id)}${select("right","右圈",choices(left),right.id)}${button("random-pair","換一組比較")}</div>
     </div>
-    <div class="pair-pictures">${picture(left)}${picture(right)}</div>
-    <div class="venn" role="group" aria-label="兩種動物的維恩圖" aria-describedby="venn-question">
+    <div class="pair-pictures">${[left,right].map(animal=>`<div class="animal-reference">${picture(animal)}<p class="species-origin">${animal.origin}</p><div class="source-links">${animal.sources.map(source=>`<a href="${source.url}" target="_blank" rel="noopener noreferrer">${source.label} ↗</a>`).join(" · ")}</div></div>`).join("")}</div>
+    <div class="venn" role="group" aria-label="兩種動物的文氏圖" aria-describedby="venn-question">
       <svg viewBox="0 0 600 280" preserveAspectRatio="none" aria-hidden="true">
         <defs>
           <linearGradient id="venn-amber" x2="0" y2="1"><stop stop-color="#a46940"/><stop offset="1" stop-color="#503c30"/></linearGradient>
@@ -279,9 +310,9 @@ function venn() {
           <ellipse cx="400" cy="140" rx="193" ry="131" stroke="#aee6bf"/>
         </g>
       </svg>
-      ${["左邊獨有","共同特徵","右邊獨有"].map((label,i)=>`<section><h3>${button("zone",label,{value:i,pressed:vennGuess===i})}</h3>
-        ${showFeatures ? (labels[i].length ? `<ul>${labels[i].map(item=>`<li>${item}</li>`).join("")}</ul>` : "<p>無列出的特徵</p>") : ""}</section>`).join("")}
-    </div><div class="bar venn-footer ${solved ? "solved" : ""}"><p id="venn-question">${question}</p>
+      ${["左邊的差異","共同特徵","右邊的差異"].map((label,i)=>`<section><h3>${button("zone",label,{value:i,pressed:vennGuess===i})}</h3>
+        ${showFeatures ? (labels[i].length ? `<ul>${labels[i].map(item=>`<li>${item}</li>`).join("")}</ul>` : "<p>目前資料不足，請換一種動物比較。</p>") : ""}</section>`).join("")}
+    </div><div class="bar venn-footer ${solved ? "solved" : ""}"><p id="venn-question">${question}${labels[1].length===1 ? '<small class="comparison-note">目前可確認的共同點較少，可以換一組繼續觀察。</small>' : ""}</p>
       ${solved && vennChallenge ? button("restart","再玩一輪",{style:"primary"}) : ""}</div></section>`;
 }
 
@@ -289,8 +320,16 @@ function fitDiagram(panel) {
   const branch = panel.firstElementChild;
   branch.style.zoom = "1";
   const padding = 12;
-  const scale = Math.min(1,(panel.clientWidth-padding)/branch.offsetWidth,(panel.clientHeight-padding)/branch.offsetHeight);
+  const scale = Math.min(1,(panel.clientWidth-padding)/Math.max(branch.offsetWidth,branch.scrollWidth),
+    (panel.clientHeight-padding)/Math.max(branch.offsetHeight,branch.scrollHeight));
   if (scale > 0) branch.style.zoom = String(scale);
+  // Fractional zoom can reflow Chinese labels. Recheck the rendered geometry.
+  for (let pass=0; pass<2; pass++) {
+    const bounds=branch.getBoundingClientRect();
+    const adjustment=Math.min(1,(panel.clientWidth-padding)/bounds.width,(panel.clientHeight-padding)/bounds.height);
+    if (adjustment>=1) break;
+    branch.style.zoom=String(Number(branch.style.zoom)*adjustment*.99);
+  }
 }
 
 const diagramObserver = new ResizeObserver(entries => {
@@ -424,6 +463,11 @@ activity.addEventListener("click", event => {
       vennGuess = Number(value);
       say(vennSolved() ? "答對了！" : "再比較兩種動物。");
       break;
+    case "random-pair":
+      pair.splice(0,2,...shuffle(bankAnimals()).slice(0,2).map(animal=>animal.id));
+      vennGuess = null;
+      say("已更換比較動物。差異是相對於目前這一對動物。");
+      break;
     case "restart":
       batch = [];
       resetRound();
@@ -444,9 +488,20 @@ activity.addEventListener("change", event => {
   if (id === "left" || id === "right") {
     vennGuess = null;
     pair[id === "left" ? 0 : 1] = value;
-    say(`已更新${pair.map(id=>animals.find(a=>a.id===id).name).join("和")}的維恩圖。`);
+    say(`已更新${pair.map(id=>animals.find(a=>a.id===id).name).join("和")}的文氏圖。`);
   }
   render({id});
+});
+
+document.querySelector("#question-bank").addEventListener("change",event=>{
+  bank = event.target.value;
+  batch = [];
+  deckPage = 0;
+  const available = bankAnimals();
+  pair.splice(0,2,available[0].id,available[1].id);
+  resetRound();
+  navigate("deck");
+  say("已切換到" + bankNames[bank] + "，請重新抽圖卡。");
 });
 
 function afterPlacement() {

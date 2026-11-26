@@ -1,0 +1,951 @@
+{
+  "kingfisher": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E7%BF%A0%E9%B3%A5",
+    "original": "https://taieol.tw/taieol/380272",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "egret": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%A4%A7%E7%99%BD%E9%B7%BA",
+    "original": "https://taieol.tw/taieol/404546",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "swallow": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%AE%B6%E7%87%95",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "sparrow": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E9%BA%BB%E9%9B%80",
+    "original": "https://taieol.tw/taieol/404623",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "butterfly": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E9%87%91%E6%96%91%E8%9D%B6",
+    "original": "https://taieol.tw/taieol/347088",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "dragonfly": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%96%84%E7%BF%85%E8%9C%BB%E8%9C%93",
+    "original": "https://taieol.tw/taieol/348307",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "pigeon": {
+    "url": "https://animaldiversity.org/accounts/Columba_livia/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "bee": {
+    "url": "https://animaldiversity.org/accounts/Apis_mellifera/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "ladybird": {
+    "url": "https://animaldiversity.org/accounts/Coccinella_septempunctata/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "moth": {
+    "url": "https://animaldiversity.org/accounts/Actias_selene/",
+    "found": false,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "snail": {
+    "url": "https://animaldiversity.org/accounts/Lissachatina_fulica/",
+    "found": false,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "snake": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%B5%A4%E5%B0%BE%E9%9D%92%E7%AB%B9%E7%B5%B2",
+    "original": "https://taieol.tw/taieol/380706",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "worm": {
+    "url": "https://animaldiversity.org/accounts/Lumbricus_terrestris/",
+    "found": false,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "spider": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E4%BA%BA%E9%9D%A2%E8%9C%98%E8%9B%9B",
+    "original": "https://taieol.tw/taieol/413284",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "ant": {
+    "url": "https://animaldiversity.org/accounts/Polyrhachis_dives/",
+    "found": false,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "centipede": {
+    "url": "https://animaldiversity.org/accounts/Scolopendra_subspinipes/",
+    "found": false,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "millipede": {
+    "url": "https://animaldiversity.org/accounts/Narceus_americanus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "alligator": {
+    "url": "https://animaldiversity.org/accounts/Alligator_mississippiensis/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "gecko": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E9%89%9B%E5%B1%B1%E5%A3%81%E8%99%8E",
+    "original": "https://taieol.tw/taieol/380666",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tortoise": {
+    "url": "https://animaldiversity.org/accounts/Aldabrachelys_gigantea/",
+    "found": false,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "elephant": {
+    "url": "https://animaldiversity.org/accounts/Elephas_maximus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "giraffe": {
+    "url": "https://animaldiversity.org/accounts/Giraffa_camelopardalis/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "zebra": {
+    "url": "https://animaldiversity.org/accounts/Equus_quagga/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tiger": {
+    "url": "https://animaldiversity.org/accounts/Panthera_tigris/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "panda": {
+    "url": "https://animaldiversity.org/accounts/Ailuropoda_melanoleuca/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "goat": {
+    "url": "https://animaldiversity.org/accounts/Capra_hircus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "camel": {
+    "url": "https://animaldiversity.org/accounts/Camelus_dromedarius/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "rhino": {
+    "url": "https://animaldiversity.org/accounts/Ceratotherium_simum/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "hippo": {
+    "url": "https://animaldiversity.org/accounts/Hippopotamus_amphibius/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "ostrich": {
+    "url": "https://animaldiversity.org/accounts/Struthio_camelus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "shark": {
+    "url": "https://animaldiversity.org/accounts/Sphyrna_lewini/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "ray": {
+    "url": "https://animaldiversity.org/accounts/Taeniura_lymma/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "seahorse": {
+    "url": "https://animaldiversity.org/accounts/Hippocampus_abdominalis/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "clown": {
+    "url": "https://animaldiversity.org/accounts/Amphiprion_ocellaris/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tuna": {
+    "url": "https://animaldiversity.org/accounts/Thunnus_albacares/",
+    "found": false,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "puffer": {
+    "url": "https://animaldiversity.org/accounts/Arothron_nigropunctatus/",
+    "found": false,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "dolphin": {
+    "url": "https://animaldiversity.org/accounts/Tursiops_truncatus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "turtle": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E7%B6%A0%E8%A0%B5%E9%BE%9C",
+    "original": "https://taieol.tw/taieol/380615",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "octopus": {
+    "url": "https://animaldiversity.org/accounts/Octopus_vulgaris/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "jelly": {
+    "url": "https://animaldiversity.org/accounts/Aurelia_aurita/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-magpie": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%87%BA%E7%81%A3%E8%97%8D%E9%B5%B2",
+    "original": "https://taieol.tw/taieol/380336",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-pheasant": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%97%8D%E8%85%B9%E9%B7%B4",
+    "original": "https://taieol.tw/taieol/380289",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-mikado": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E9%BB%91%E9%95%B7%E5%B0%BE%E9%9B%89",
+    "original": "https://taieol.tw/taieol/380291",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-barbet": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E4%BA%94%E8%89%B2%E9%B3%A5",
+    "original": "https://taieol.tw/taieol/430649",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-bulbul": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E7%99%BD%E9%A0%AD%E7%BF%81",
+    "found": false,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-blackbulbul": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E7%B4%85%E5%98%B4%E9%BB%91%E9%B5%AF",
+    "found": false,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-tit": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E9%BB%83%E5%B1%B1%E9%9B%80",
+    "original": "https://taieol.tw/taieol/432368",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-partridge": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%87%BA%E7%81%A3%E7%AB%B9%E9%9B%9E",
+    "found": false,
+    "status": 404,
+    "checked": "2026-11-26"
+  },
+  "tw-dove": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E7%8F%A0%E9%A0%B8%E6%96%91%E9%B3%A9",
+    "original": "https://taieol.tw/taieol/380266",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-drongo": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%A4%A7%E5%8D%B7%E5%B0%BE",
+    "found": false,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-swallowtail": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E7%BF%A0%E9%B3%B3%E8%9D%B6",
+    "original": "https://taieol.tw/taieol/347285",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-butterfly": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%A4%A7%E7%99%BD%E6%96%91%E8%9D%B6",
+    "original": "https://taieol.tw/taieol/347122",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-rhino-beetle": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E7%8D%A8%E8%A7%92%E4%BB%99",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-stag": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E9%AB%98%E7%A0%82%E6%B7%B1%E5%B1%B1%E9%8D%AC%E5%BD%A2%E8%9F%B2",
+    "original": "https://taieol.tw/taieol/422489",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-macaque": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%87%BA%E7%81%A3%E7%8D%BC%E7%8C%B4",
+    "original": "https://taieol.tw/taieol/380590",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-bear": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%87%BA%E7%81%A3%E9%BB%91%E7%86%8A",
+    "original": "https://taieol.tw/taieol/380525",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-serow": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%87%BA%E7%81%A3%E9%87%8E%E5%B1%B1%E7%BE%8A",
+    "original": "https://taieol.tw/taieol/416105",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-muntjac": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%87%BA%E7%81%A3%E5%B1%B1%E7%BE%8C",
+    "original": "https://taieol.tw/taieol/380515",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-leopardcat": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E7%9F%B3%E8%99%8E",
+    "original": "https://taieol.tw/taieol/416107",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-pangolin": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E7%A9%BF%E5%B1%B1%E7%94%B2",
+    "original": "https://taieol.tw/taieol/380589",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-squirrel": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%B5%A4%E8%85%B9%E6%9D%BE%E9%BC%A0",
+    "original": "https://taieol.tw/taieol/380605",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-civet": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E7%99%BD%E9%BC%BB%E5%BF%83",
+    "original": "https://taieol.tw/taieol/380526",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-mongoose": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E9%A3%9F%E8%9F%B9%E7%8D%B4",
+    "original": "https://taieol.tw/taieol/416108",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-badger": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E9%BC%AC%E8%B2%9B",
+    "original": "https://taieol.tw/taieol/380522",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-lizard": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E6%96%AF%E6%96%87%E8%B1%AA%E6%B0%8F%E6%94%80%E8%9C%A5",
+    "original": "https://taieol.tw/taieol/380625",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-skink": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E9%BA%97%E7%B4%8B%E7%9F%B3%E9%BE%8D%E5%AD%90",
+    "original": "https://taieol.tw/taieol/427239",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-turtle": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E9%A3%9F%E8%9B%87%E9%BE%9C",
+    "original": "https://taieol.tw/taieol/380611",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-ratsnake": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E9%BB%91%E7%9C%89%E9%8C%A6%E8%9B%87",
+    "found": false,
+    "status": 404,
+    "checked": "2026-11-26"
+  },
+  "tw-snail": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%87%BA%E7%81%A3%E8%9D%B8%E7%89%9B",
+    "original": "https://taieol.tw/taieol/402919",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-cricket": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%87%BA%E7%81%A3%E5%A4%A7%E8%9F%8B%E8%9F%80",
+    "original": "https://taieol.tw/taieol/348345",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-mantis": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E4%B8%AD%E8%8F%AF%E5%A4%A7%E5%88%80%E8%9E%B3",
+    "found": false,
+    "status": 404,
+    "checked": "2026-11-26"
+  },
+  "tw-frog": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%87%BA%E5%8C%97%E6%A8%B9%E8%9B%99",
+    "original": "https://taieol.tw/taieol/380052",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-jadefrog": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E7%BF%A1%E7%BF%A0%E6%A8%B9%E8%9B%99",
+    "original": "https://taieol.tw/taieol/380051",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-moltrecht": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%8E%AB%E6%B0%8F%E6%A8%B9%E8%9B%99",
+    "original": "https://taieol.tw/taieol/380050",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-toad": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E7%9B%A4%E5%8F%A4%E8%9F%BE%E8%9C%8D",
+    "original": "https://taieol.tw/taieol/380021",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-salmon": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%87%BA%E7%81%A3%E6%AB%BB%E8%8A%B1%E9%89%A4%E5%90%BB%E9%AE%AD",
+    "found": false,
+    "status": 404,
+    "checked": "2026-11-26"
+  },
+  "tw-salamander": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E9%98%BF%E9%87%8C%E5%B1%B1%E5%B1%B1%E6%A4%92%E9%AD%9A",
+    "original": "https://taieol.tw/taieol/380053",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-bitterling": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%87%BA%E7%81%A3%E7%9F%B3%E9%AE%92",
+    "found": false,
+    "status": 404,
+    "checked": "2026-11-26"
+  },
+  "tw-chub": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E7%B2%97%E9%A6%96%E9%A6%AC%E5%8F%A3%E9%B1%B2",
+    "original": "https://taieol.tw/taieol/381031",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-goby": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E6%98%8E%E6%BD%AD%E5%90%BB%E9%B0%95%E8%99%8E",
+    "original": "https://taieol.tw/taieol/381836",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-mudskipper": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%BD%88%E5%A1%97%E9%AD%9A",
+    "original": "https://taieol.tw/taieol/381821",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-eel": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E6%97%A5%E6%9C%AC%E9%B0%BB%E9%B1%BA",
+    "original": "https://taieol.tw/taieol/380711",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-mullet": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E9%AF%94",
+    "original": "https://taieol.tw/taieol/381182",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-lionfish": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E9%AD%94%E9%AC%BC%E7%B0%91%E9%AE%8B",
+    "original": "https://taieol.tw/taieol/382867",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-clown": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%85%8B%E6%B0%8F%E9%9B%99%E9%8B%B8%E9%AD%9A",
+    "original": "https://taieol.tw/taieol/382318",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-milkfish": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%99%B1%E7%9B%AE%E9%AD%9A",
+    "original": "https://taieol.tw/taieol/381130",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-cuttlefish": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%99%8E%E6%96%91%E7%83%8F%E8%B3%8A",
+    "found": false,
+    "status": 404,
+    "checked": "2026-11-26"
+  },
+  "tw-crab": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%BC%A7%E9%82%8A%E7%AE%A1%E6%8B%9B%E6%BD%AE%E8%9F%B9",
+    "original": "https://taieol.tw/taieol/431610",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-lobster": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E9%8C%A6%E7%B9%A1%E9%BE%8D%E8%9D%A6",
+    "original": "https://taieol.tw/taieol/311440",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "tw-horseshoe": {
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E4%B8%89%E6%A3%98%E9%B1%9F",
+    "original": "https://taieol.tw/taieol/414611",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-eagle": {
+    "url": "https://animaldiversity.org/accounts/Haliaeetus_leucocephalus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-vulture": {
+    "url": "https://animaldiversity.org/accounts/Vultur_gryphus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-owl": {
+    "url": "https://animaldiversity.org/accounts/Tyto_alba/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-toucan": {
+    "url": "https://animaldiversity.org/accounts/Ramphastos_toco/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-snowyowl": {
+    "url": "https://animaldiversity.org/accounts/Nyctea_scandiaca/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-macaw": {
+    "url": "https://animaldiversity.org/accounts/Ara_macao/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-hornbill": {
+    "url": "https://animaldiversity.org/accounts/Buceros_bicornis/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-cockatoo": {
+    "url": "https://animaldiversity.org/accounts/Cacatua_galerita/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-hummingbird": {
+    "url": "https://animaldiversity.org/accounts/Archilochus_colubris/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-flamingo": {
+    "url": "https://animaldiversity.org/accounts/Phoenicopterus_roseus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-pelican": {
+    "url": "https://animaldiversity.org/accounts/Pelecanus_onocrotalus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-kiwi": {
+    "url": "https://animaldiversity.org/accounts/Apteryx_mantelli/",
+    "found": false,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-penguin": {
+    "url": "https://animaldiversity.org/accounts/Aptenodytes_patagonicus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-puffin": {
+    "url": "https://animaldiversity.org/accounts/Fratercula_arctica/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-birdofparadise": {
+    "url": "https://animaldiversity.org/accounts/Paradisaea_apoda/",
+    "found": false,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-bat": {
+    "url": "https://animaldiversity.org/accounts/Pteropus_giganteus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-monarch": {
+    "url": "https://animaldiversity.org/accounts/Danaus_plexippus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-atlas": {
+    "url": "https://animaldiversity.org/accounts/Attacus_atlas/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-orchidmantis": {
+    "url": "https://animaldiversity.org/accounts/Hymenopus_coronatus/",
+    "found": false,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-morpho": {
+    "url": "https://animaldiversity.org/accounts/Morpho_menelaus/",
+    "found": false,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-lion": {
+    "url": "https://animaldiversity.org/accounts/Panthera_leo/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-leopard": {
+    "url": "https://animaldiversity.org/accounts/Panthera_pardus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-cheetah": {
+    "url": "https://animaldiversity.org/accounts/Acinonyx_jubatus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-jaguar": {
+    "url": "https://animaldiversity.org/accounts/Panthera_onca/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-snowleopard": {
+    "url": "https://animaldiversity.org/accounts/Uncia_uncia/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-redpanda": {
+    "url": "https://animaldiversity.org/accounts/Ailurus_fulgens/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-polarbear": {
+    "url": "https://animaldiversity.org/accounts/Ursus_maritimus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-brownbear": {
+    "url": "https://animaldiversity.org/accounts/Ursus_arctos/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-wolf": {
+    "url": "https://animaldiversity.org/accounts/Canis_lupus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-fox": {
+    "url": "https://animaldiversity.org/accounts/Vulpes_vulpes/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-fennec": {
+    "url": "https://animaldiversity.org/accounts/Vulpes_zerda/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-gorilla": {
+    "url": "https://animaldiversity.org/accounts/Gorilla_gorilla/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-orangutan": {
+    "url": "https://animaldiversity.org/accounts/Pongo_pygmaeus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-lemur": {
+    "url": "https://animaldiversity.org/accounts/Lemur_catta/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-sloth": {
+    "url": "https://animaldiversity.org/accounts/Bradypus_variegatus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-anteater": {
+    "url": "https://animaldiversity.org/accounts/Myrmecophaga_tridactyla/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-armadillo": {
+    "url": "https://animaldiversity.org/accounts/Dasypus_novemcinctus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-kangaroo": {
+    "url": "https://animaldiversity.org/accounts/Macropus_rufus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-zebra": {
+    "url": "https://animaldiversity.org/accounts/Equus_grevyi/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-okapi": {
+    "url": "https://animaldiversity.org/accounts/Okapia_johnstoni/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-orca": {
+    "url": "https://animaldiversity.org/accounts/Orcinus_orca/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-beluga": {
+    "url": "https://animaldiversity.org/accounts/Delphinapterus_leucas/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-humpback": {
+    "url": "https://animaldiversity.org/accounts/Megaptera_novaeangliae/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-sperm": {
+    "url": "https://animaldiversity.org/accounts/Physeter_catodon/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-manatee": {
+    "url": "https://animaldiversity.org/accounts/Trichechus_manatus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-dugong": {
+    "url": "https://animaldiversity.org/accounts/Dugong_dugon/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-walrus": {
+    "url": "https://animaldiversity.org/accounts/Odobenus_rosmarus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-sealion": {
+    "url": "https://animaldiversity.org/accounts/Zalophus_californianus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-seal": {
+    "url": "https://animaldiversity.org/accounts/Phoca_vitulina/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-platypus": {
+    "url": "https://animaldiversity.org/accounts/Ornithorhynchus_anatinus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-axolotl": {
+    "url": "https://animaldiversity.org/accounts/Ambystoma_mexicanum/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-salamander": {
+    "url": "https://animaldiversity.org/accounts/Andrias_japonicus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-gavial": {
+    "url": "https://animaldiversity.org/accounts/Gavialis_gangeticus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-whaleshark": {
+    "url": "https://animaldiversity.org/accounts/Rhincodon_typus/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-crocodile": {
+    "url": "https://animaldiversity.org/accounts/Crocodylus_niloticus/",
+    "found": false,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-manta": {
+    "url": "https://animaldiversity.org/accounts/Manta_birostris/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-nautilus": {
+    "url": "https://animaldiversity.org/accounts/Nautilus_pompilius/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-sawfish": {
+    "url": "https://animaldiversity.org/accounts/Pristis_zijsron/",
+    "found": false,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-leafy": {
+    "url": "https://animaldiversity.org/accounts/Phycodurus_eques/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  },
+  "w-starfish": {
+    "url": "https://animaldiversity.org/accounts/Acanthaster_planci/",
+    "found": true,
+    "status": 200,
+    "checked": "2026-11-26"
+  }
+}

@@ -1,2 +1,9 @@
 draw-animals.cjs
 *.md
+*-catalog.cjs
+catalog-seeds.cjs
+check-*.cjs
+test-*.cjs
+species-sources.json
+description-sources.json
+source-overrides.json
