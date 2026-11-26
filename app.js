@@ -163,7 +163,7 @@ function tree() {
     : "所有動物都已分到各自的末端。現在可以核對整棵樹。";
     return '<section class="screen"><h2>分類樹總覽</h2><div class="tree-review tree-diagram" role="region" aria-label="由上往下的分類樹" tabindex="0">' + diagramBranch(rootBranch) +
       '</div><div class="bar tree-footer"><p>' + message + '</p>' +
-      (sorted ? button("go","前往文氏圖",{value:"venn",style:"primary"}) :
+      (sorted ? button("go","前往文氏圖（維恩圖）",{value:"venn",style:"primary"}) :
         reviewBranch ? button("retry","修正分支",{style:"primary"}) :
         button("check","檢查整棵樹",{style:"primary"})) + '</div></section>';
   }
@@ -291,11 +291,11 @@ function venn() {
     ? vennChallenge ? "任務完成！你找對了特徵所在的區域。" : "答對了！試著換一種動物比較。"
     : `「${challenge}」應放在哪一區？${vennGuess===null ? "" : " 先判斷左邊有沒有這項特徵，再判斷右邊。"}`;
   return `<section class="screen compare">
-    <div><h2>文氏圖：比較兩種動物</h2>
+    <div><h2>文氏圖（維恩圖）：比較兩種動物</h2>
       <div class="pair-select">${select("left","左圈",choices(right),left.id)}${select("right","右圈",choices(left),right.id)}${button("random-pair","換一組比較")}</div>
     </div>
     <div class="pair-pictures">${[left,right].map(animal=>`<div class="animal-reference">${picture(animal)}<p class="species-origin">${animal.origin}</p><div class="source-links">${animal.sources.map(source=>`<a href="${source.url}" target="_blank" rel="noopener noreferrer">${source.label} ↗</a>`).join(" · ")}</div></div>`).join("")}</div>
-    <div class="venn" role="group" aria-label="兩種動物的文氏圖" aria-describedby="venn-question">
+    <div class="venn" role="group" aria-label="兩種動物的文氏圖（維恩圖）" aria-describedby="venn-question">
       <svg viewBox="0 0 600 280" preserveAspectRatio="none" aria-hidden="true">
         <defs>
           <linearGradient id="venn-amber" x2="0" y2="1"><stop stop-color="#a46940"/><stop offset="1" stop-color="#503c30"/></linearGradient>
@@ -488,7 +488,7 @@ activity.addEventListener("change", event => {
   if (id === "left" || id === "right") {
     vennGuess = null;
     pair[id === "left" ? 0 : 1] = value;
-    say(`已更新${pair.map(id=>animals.find(a=>a.id===id).name).join("和")}的文氏圖。`);
+    say(`已更新${pair.map(id=>animals.find(a=>a.id===id).name).join("和")}的文氏圖（維恩圖）。`);
   }
   render({id});
 });
